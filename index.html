@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lakshya Gupta — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome for icons -->
+  <script src="https://kit.fontawesome.com/6d3b9b6f2a.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <div class="brand">
+        <a href="#home">Lakshya<span class="dot">.</span></a>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left reveal">
+        <h1 class="hero-title">Hi, I’m <span class="name">Lakshya Gupta</span></h1>
+        <h2 class="hero-sub"> <span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">AI-ML Enthusiast | B.Tech CSE Student</p>
+
+        <div class="hero-cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="#" id="resumeBtn">Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="profile-card">
+          <div class="avatar">
+            <!-- Placeholder avatar -->
+            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect width="24" height="24" rx="4" fill="#2b2b2b"></rect>
+              <path d="M12 13a3 3 0 100-6 3 3 0 000 6z" fill="#6b7280"></path>
+              <path d="M4 20a7.5 7.5 0 0116 0" fill="#6b7280"></path>
+            </svg>
+          </div>
+          <div class="profile-meta">
+            <h3>Lakshya Gupta</h3>
+            <p>AI-ML Enthusiast</p>
+            <div class="socials">
+              <a href="https://www.linkedin.com/in/guptalakshya123" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+              <a href="https://github.com/itsdeveloper-lakshya" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+              <a href="mailto:lakshyag057@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container section-inner">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a passionate Computer Science Engineering student specializing in <strong>Artificial Intelligence & Machine Learning</strong>.
+            I enjoy building projects that solve real-world problems through data-driven insights, automation, and creative applications of AI.
+            My interests lie in <strong>Machine Learning, Deep Learning, and Full Stack Development</strong>, and I’m constantly exploring ways to grow as a developer and innovator.
+          </p>
+
+          <ul class="about-list">
+            <li><strong>Location:</strong> India</li>
+            <li><strong>Email:</strong> lakshyag057@gmail.com</li>
+            <li><strong>Education:</strong> B.Tech CSE (ongoing)</li>
+          </ul>
+        </div>
+
+        <div class="about-stats reveal">
+          <div class="skill-card">
+            <h4>Top Skills</h4>
+            <div class="skill-item"><span>Python</span><div class="bar"><div style="width:90%"></div></div></div>
+            <div class="skill-item"><span>Machine Learning</span><div class="bar"><div style="width:85%"></div></div></div>
+            <div class="skill-item"><span>HTML/CSS/JS</span><div class="bar"><div style="width:88%"></div></div></div>
+            <div class="skill-item"><span>Deep Learning</span><div class="bar"><div style="width:75%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="container section-inner">
+      <h2 class="section-title reveal">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Programming Languages</h3>
+          <p>Python · Java · JavaScript</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Web Development</h3>
+          <p>HTML · CSS · React · JavaScript</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Databases</h3>
+          <p>MySQL</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>AI / ML</h3>
+          <p>Machine Learning · Deep Learning · OpenCV · Keras</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container section-inner">
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>ASL Translator</h3>
+            <div class="tags">Python · ML · HTML · CSS</div>
+          </div>
+          <p class="project-desc">Developed a sign language translator using Python, HTML, CSS, and Machine Learning to convert gestures into text and speech—improving accessibility and communication.</p>
+          <div class="project-actions">
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn-sm btn-outline" href="https://github.com/itsdeveloper-lakshya" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>Emotion Detection</h3>
+            <div class="tags">OpenCV · Keras · CNN</div>
+          </div>
+          <p class="project-desc">Built a real-time emotion detection system using a CNN model with OpenCV and Keras for expression regression and live video analysis.</p>
+          <div class="project-actions">
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn-sm btn-outline" href="https://github.com/itsdeveloper-lakshya" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section alt">
+    <div class="container section-inner">
+      <h2 class="section-title reveal">Certificates</h2>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <h4>DOSS Technical Training Program</h4>
+          <p>DHEX</p>
+        </div>
+        <div class="cert-card reveal">
+          <h4>Supervised Machine Learning: Regression and Classification</h4>
+          <p>Stanford Online (DeepLearning.AI)</p>
+        </div>
+        <div class="cert-card reveal">
+          <h4>Introduction to Artificial Intelligence (AI)</h4>
+          <p>IBM (Coursera)</p>
+        </div>
+        <div class="cert-card reveal">
+          <h4>Postman API Fundamental Student Expert</h4>
+          <p>Postman</p>
+        </div>
+        <div class="cert-card reveal">
+          <h4>Advanced Prompt Engineering</h4>
+          <p>Khwaja Moinuddin Chishti Language University</p>
+        </div>
+        <div class="cert-card reveal">
+          <h4>Quantum Computing</h4>
+          <p>DOSS</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container section-inner">
+      <h2 class="section-title reveal">Contact</h2>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contactForm" onsubmit="return false;">
+          <div class="form-row"><input type="text" placeholder="Your Name" id="name" required></div>
+          <div class="form-row"><input type="email" placeholder="Your Email" id="email" required></div>
+          <div class="form-row"><textarea placeholder="Your Message" id="message" rows="5" required></textarea></div>
+
+          <div class="form-actions">
+            <button class="btn" id="sendBtn">Send Message</button>
+            <button class="btn btn-outline" type="reset">Reset</button>
+          </div>
+          <p class="note">Note: Form is styled only (no backend). Clicking Send will open your mail client.</p>
+        </form>
+
+        <div class="contact-card reveal">
+          <h3>Get in touch</h3>
+          <p>Email: <a href="mailto:lakshyag057@gmail.com">lakshyag057@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/guptalakshya123" target="_blank">guptalakshya123</a></p>
+          <p>GitHub: <a href="https://github.com/itsdeveloper-lakshya" target="_blank">itsdeveloper-lakshya</a></p>
+
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/guptalakshya123" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/itsdeveloper-lakshya" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+            <a href="mailto:lakshyag057@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Lakshya Gupta — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
